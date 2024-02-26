@@ -25,5 +25,5 @@ Includes all the GUI code for the following functions:
 - Home
 - Item list
 
-### [testing](https://github.com/EECS2311/EECS2311/tree/main/src/test)
+### [Testing](https://github.com/EECS2311/EECS2311/tree/main/src/test)
 Includes all the testing files for the source codes.
