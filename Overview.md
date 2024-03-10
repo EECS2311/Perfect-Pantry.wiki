@@ -7,9 +7,9 @@ This is an application that allows users to add their pantry into a virtual cont
 * Create, delete, and rename a pantry container
 * Add and delete items within a pantry
 * Label a food item with a food group tag by selecting from a dropdown
-* Calendar and lists to display and notify expiring items
+* Calendar to display expiring items
 * Set up a lasting database that stores inputted items within a pantry container 
-* Sort by columns and filter items within a container
+* Sort by columns (name, quantity, food freshness, food group, expiry date) and filter items within a container
 * Auto assign food freshness tag to food items based on current date
 * Colour code the item entries by their food freshness tag 
 * Add, delete, and cross items from grocery list and can export the list to a txt file
